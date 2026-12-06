@@ -179,6 +179,7 @@ class DuelRepository {
         val updates = mapOf(
             "matchNumber" to nextMatchNumber,
             "status" to firstTurnStatus,
+            "winnerRole" to "",
             "config/seed" to newSeed,
             "liveField" to DuelFieldSnapshot(),
             "host/score" to 0,

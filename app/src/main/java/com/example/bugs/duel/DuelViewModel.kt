@@ -256,6 +256,14 @@ class DuelViewModel(
                 uiState = uiState.copy(phase = newPhase, room = room)
 
                 val turnKey = "${room.matchNumber}_${room.status}"
+                if (isOngoingTurn && turnStartedKey != turnKey) {
+                    turnStartedKey = turnKey
+                    lastOpponentActivityLocalAt = System.currentTimeMillis()
+                    if (newPhase == DuelPhase.MY_TURN) {
+                        startLocalTurn(room, isHost, gameViewModel)
+                    }
+                }
+
                 if (newPhase == DuelPhase.MY_TURN && turnStartedKey != turnKey) {
                     turnStartedKey = turnKey
                     lastOpponentActivityLocalAt = System.currentTimeMillis()
