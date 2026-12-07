@@ -28,11 +28,11 @@
 1. Склонируйте репозиторий.
 * По HTTPs
 ```bash
-git clone https://github.com/Danil2305A/sibsutis-mobile-programming.git
+git clone https://github.com/Danil2305A/sibsutis-mobile-programming-part-1.git
 ```
 * C использованием SSH (рекомендуется)
 ```bash
-git clone git@github.com:Danil2305A/sibsutis-mobile-programming.git
+git clone git@github.com:Danil2305A/sibsutis-mobile-programming-part-1.git
 ```
 2. Откройте репозиторий в Android Studio.
 3. Синхронизируйте проект с помощью Gradle. Дождитесь завершения, может занять некоторое время.
